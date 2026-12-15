@@ -2,10 +2,11 @@
 
 Site institucional de um escritório de contabilidade, desenvolvido do zero com HTML, CSS e JavaScript puro (sem frameworks), publicado via GitHub Pages.
 
-🔗 **Site no ar:** _[adicione aqui o endereço do domínio]_
+🔗 **Site no ar:** https://www.contabilidademiiller.com.br/
 
-<!-- Adicione um print da página: salve em assets/img/preview.png e descomente a linha abaixo -->
-<!-- ![Prévia do site](assets/img/preview.png) -->
+<img width="1916" height="870" alt="image" src="https://github.com/user-attachments/assets/363be962-3ca5-4144-b3da-3bb0ebf8fb10" />
+
+[Prévia do site](assets/img/preview.png)
 
 ## O que o projeto entrega
 
