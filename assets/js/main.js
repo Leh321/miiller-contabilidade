@@ -195,7 +195,11 @@ const views = {
       "A Miiller",
       "Uma empresa construída sobre experiência, proximidade e acompanhamento.",
     ) +
-    `<section class="sec"><div class="w g2"><div><h2>Carlos Eduardo Miiller</h2><p>Fundador da Miiller Contabilidade, com quase 30 anos de experiência profissional contábil.</p><p>A empresa soma mais de 10 anos de história e mais de 500 clientes atendidos ao longo da trajetória.</p>${stats}</div></div></section><section class="cr sec"><div class="w g3"><div><h3>Nossa forma de trabalhar</h3><p>[Texto a fornecer]</p></div><div><h3>Missão, visão e valores</h3><p>[Texto a fornecer]</p></div><div><h3>Galeria institucional</h3><p>[Fotos a fornecer]</p></div></div></section>`,
+    `<section class="sec"><div class="w g2"><div><h2>Carlos Eduardo Miiller</h2><p>Fundador da Miiller Contabilidade, com quase 30 anos de experiência profissional contábil.</p><p>A empresa soma mais de 10 anos de história e mais de 500 clientes atendidos ao longo da trajetória.</p>${stats}</div></div></section><section class="cr sec"><div class="w g3"><div><h3>Nossa forma de trabalhar</h3><p>Acreditamos que uma boa contabilidade vai além de cumprir obrigações. Trabalhamos com responsabilidade, transparência e atenção a cada detalhe, oferecendo acompanhamento próximo e soluções que contribuem para a organização e o crescimento de cada negócio.</p></div><div><h3>Missão, visão e valores</h3><p>Missão: Oferecer serviços contábeis com excelência, responsabilidade e transparência, contribuindo para a segurança e o desenvolvimento dos nossos clientes.
+
+Visão: Ser reconhecida pela confiança, qualidade dos serviços e pelo relacionamento sólido construído com cada cliente.
+
+Valores: Ética, comprometimento, transparência, respeito, responsabilidade e busca constante pela excelência.</p></div><div></div></div></section>`,
   servicos: () =>
     head(
       "Serviços",
