@@ -151,7 +151,7 @@ const svList = () =>
     (s, i) =>
       `<a class="r" href="#${s[0]}">${ic(i)}<h3>${s[1]}</h3><span class="d">${s[2]}</span><span class="l">Saiba mais</span></a>`,
   ).join("");
-const stats = `<div class="st"><div><b data-n="10">0</b>anos de história empresarial</div><div><b data-n="30">0</b>anos de experiência contábil do fundador (quase)</div><div><b data-n="500">0</b>clientes atendidos ao longo da trajetória</div></div>`;
+const stats = `<div class="st"><div><b data-n="10">0</b>anos de história empresarial</div><div><b data-n="30">0</b>anos de experiência contábil do fundador</div><div><b data-n="500">0</b>clientes atendidos ao longo da trajetória</div></div>`;
 // ===== Páginas (uma função por rota) =====
 const views = {
   inicio:
